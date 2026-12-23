@@ -9,7 +9,7 @@ on:
 
 jobs:
   update_model_prices:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     permissions:
       contents: write
       pull-requests: write    
